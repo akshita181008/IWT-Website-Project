@@ -1,6 +1,6 @@
 
 import './App.css'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
@@ -13,7 +13,7 @@ import AdminLogin from './pages/AdminLogin'
 
 function App() {
   return (
-    <BrowserRouter basename="/IWT-Website-Project">
+    <HashRouter>
       <Navbar />
 
       <Routes>
@@ -25,7 +25,7 @@ function App() {
         <Route path="/join" element={<JoinPage />} />
         <Route path="/admin-login" element={<AdminLogin />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
