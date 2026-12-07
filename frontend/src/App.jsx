@@ -10,9 +10,10 @@ import EventsPage from './pages/EventsPage'
 import ProjectsPage from './pages/ProjectsPage'
 import JoinPage from './pages/JoinPage'
 import AdminLogin from './pages/AdminLogin'
+
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/IWT-Website-Project">
       <Navbar />
 
       <Routes>
@@ -24,7 +25,6 @@ function App() {
         <Route path="/join" element={<JoinPage />} />
         <Route path="/admin-login" element={<AdminLogin />} />
       </Routes>
-
     </BrowserRouter>
   )
 }
